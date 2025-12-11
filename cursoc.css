@@ -1,0 +1,167 @@
+/*--------------------------
+   ESTILO MODERNO PARA CURSO DE C
+---------------------------*/
+
+:root {
+    --color-primario: #0a84ff;
+    --color-secundario: #005fcc;
+    --color-oscuro: #1a1a1a;
+    --color-texto: #2a2a2a;
+    --color-fondo: #f6f8fa;
+    --color-card: #ffffff;
+    --color-acento: #ffb300;
+    --bordes: 12px;
+    --sombra: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+/*--------------------------
+   ESTILO GENERAL
+---------------------------*/
+
+BODY {
+    background: var(--color-fondo);
+    margin: 0;
+    padding: 0 20px;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    color: var(--color-texto);
+}
+
+/*--------------------------
+   ENCABEZADOS
+---------------------------*/
+
+H1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-oscuro);
+    margin-top: 30px;
+    border-bottom: 3px solid var(--color-primario);
+    padding-bottom: 10px;
+}
+
+H2 {
+    font-size: 22px;
+    color: var(--color-secundario);
+    background: #e8f1ff;
+    padding: 12px;
+    border-left: 6px solid var(--color-primario);
+    border-radius: var(--bordes);
+    margin-top: 40px;
+}
+
+H3 {
+    font-size: 18px;
+    color: var(--color-oscuro);
+    text-decoration: underline;
+}
+
+/*--------------------------
+   PÁRRAFOS Y TEXTO
+---------------------------*/
+
+P, .texto {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+UL {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/*--------------------------
+   LINKS
+---------------------------*/
+
+A, .volver, .barranav {
+    color: var(--color-primario);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+A:hover, .volver:hover {
+    text-decoration: underline;
+}
+
+/*--------------------------
+   TARJETAS Y RECUADROS
+---------------------------*/
+
+.ejemplo, .nota, .resultado {
+    background: var(--color-card);
+    padding: 15px;
+    border-radius: var(--bordes);
+    margin: 20px 0;
+    box-shadow: var(--sombra);
+}
+
+.ejemplo {
+    border-left: 5px solid var(--color-acento);
+}
+
+.nota {
+    border-left: 5px solid var(--color-primario);
+}
+
+.resultado {
+    background: #eef2f6;
+    border-left: 5px solid #888;
+}
+
+/*--------------------------
+   CÓDIGO
+---------------------------*/
+
+pre, code {
+    background: #1e1e1e;
+    color: #e0e0e0;
+    padding: 12px;
+    border-radius: var(--bordes);
+    font-size: 14px;
+    overflow-x: auto;
+}
+
+/*--------------------------
+   BARRA DE NAVEGACIÓN
+---------------------------*/
+
+.barranavegaciontop, .barranavegacionabajo {
+    margin: 20px 0;
+    padding: 10px;
+    background: var(--color-card);
+    border-radius: var(--bordes);
+    box-shadow: var(--sombra);
+    font-size: 14px;
+    text-align: center;
+}
+
+/*--------------------------
+   LETRA C (resaltada)
+---------------------------*/
+
+.letraC {
+    font-weight: bold;
+    color: var(--color-secundario);
+    font-size: 18px;
+}
+
+/*--------------------------
+   CLASES PEQUEÑAS
+---------------------------*/
+
+.mini {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.comprobado {
+    color: var(--color-primario);
+    font-size: 12px;
+}
+
+.volver {
+    display: block;
+    margin: 30px 0;
+    text-align: center;
+    font-size: 13px;
+}
